@@ -1,0 +1,5 @@
+# Used by electron-updater in dev to simulate the update feed.
+provider: github
+owner: your-github-user
+repo: nexus-crypto
+updaterCacheDirName: nexus-crypto-updater
